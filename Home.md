@@ -6,7 +6,7 @@ Welcome to the overview wiki!
 ![Layer Architecture with standard features: logging, middleware log tracing, config, data validation](https://cdn-images-1.medium.com/max/800/1*8UjJSv_tW0xBKFXKZu86MA.png)
 
 ## Modular
-![Modular](https://cdn-images-1.medium.com/max/800/1*1vc9PSQuTTtpmvrmoxqYsw.png)
+![Modular](https://cdn-images-1.medium.com/max/800/1*4HiwRE5aGQedPQdIP3NhMA.png)
 
 ## Admin
 ![Modular](https://cdn-images-1.medium.com/max/800/1*hV7nLWtkj-qp5VuplZfGxg.png)
