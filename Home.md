@@ -9,4 +9,4 @@ Welcome to the overview wiki!
 ![Modular](https://cdn-images-1.medium.com/max/800/1*BRkCrrb-_Av79QgsqBUkHg.png)
 
 ## Admin
-![Modular](https://cdn-images-1.medium.com/max/800/1*hV7nLWtkj-qp5VuplZfGxg.png)
+![Modular](https://cdn-images-1.medium.com/max/800/1*V-FnvCIfTfA4JqZmYhVGjQ.png)
