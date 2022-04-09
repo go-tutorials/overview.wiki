@@ -9,7 +9,7 @@ Welcome to the overview wiki!
 ![Modular](https://cdn-images-1.medium.com/max/800/1*BRkCrrb-_Av79QgsqBUkHg.png)
 
 ## Subscription
-![subscription](https://cdn-images-1.medium.com/max/800/1*1BHFjZzSkBLr7RToTNgyRg.png)
+![subscription](https://cdn-images-1.medium.com/max/800/1*Y4QUN6QnfmJgaKigcNHbQA.png)
 
 ## Admin
 ![Modular](https://cdn-images-1.medium.com/max/800/1*V-FnvCIfTfA4JqZmYhVGjQ.png)
