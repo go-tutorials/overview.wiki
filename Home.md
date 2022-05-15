@@ -18,5 +18,5 @@ Welcome to the overview wiki!
 
 ## Lowcode
 ![Components](https://cdn-images-1.medium.com/max/800/1*Go1GwfmpBtVdAUntrR2qyQ.png)
-![Business View](https://cdn-images-1.medium.com/max/800/1*F9OmEE3sGNn8n3NweL_RMQ.png)
+![Business View](https://cdn-images-1.medium.com/max/800/1*h1yBRlCWPUMAvS5Zw5k4ag.png)
 
