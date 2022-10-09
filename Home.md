@@ -13,6 +13,10 @@ Welcome to the overview wiki!
 ## Subscription
 ![subscription](https://cdn-images-1.medium.com/max/800/1*Y4QUN6QnfmJgaKigcNHbQA.png)
 
+## Importer
+![Import Flow](https://cdn-images-1.medium.com/max/800/1*nIFNrOx1L3PBkwW2yF4kow.png)
+![Importer](https://cdn-images-1.medium.com/max/800/1*I3LidaKVlIjPm2Xhpa5SJg.png)
+
 ## Admin
 ![Modular](https://cdn-images-1.medium.com/max/800/1*V-FnvCIfTfA4JqZmYhVGjQ.png)
 
