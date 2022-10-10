@@ -15,7 +15,7 @@ Welcome to the overview wiki!
 
 ## Importer
 ![Import Flow](https://cdn-images-1.medium.com/max/800/1*Tv05E9lcvM9PaTLJ-UoEaA.png)
-![Import Flow](https://drive.google.com/file/d/1Usx4Xv5Pd9qgdtLqkCEhUg_lkaypJbk4/view?usp=sharing)
+![Import Flow](https://storage.googleapis.com/go-firestore-rest-api.appspot.com/import.png)
 ![Importer](https://cdn-images-1.medium.com/max/800/1*nMu5_jZJ1omzIB5VK5Lh-w.png)
 
 ## Admin
